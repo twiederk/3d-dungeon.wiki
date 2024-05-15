@@ -6,3 +6,4 @@
   * [3D Dungeon Code Walkthrough in Under 15 Minutes - Godot 3.4](https://www.youtube.com/watch?v=6yqObNCkiiY&list=PLqd33NMgrBvPP-UtQNysP3WIRP6bgz7fr)
 * Implement loading of 2D map use tests of [Paper labyrinth](https://www.codingame.com/ide/puzzle/paper-labyrinth)
   * convert tests in format of Procedural Generation in Godot - Part 1: Mazes
+  * [Paper Labyrinth Notes](https://github.com/twiederk/Coding-Game-Puzzles/blob/master/src/test/resources/PaperLabyrinthNotes.jpg)
