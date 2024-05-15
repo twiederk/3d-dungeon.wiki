@@ -1,0 +1,8 @@
+* Create 2D view out of 2D map based on Procedural Generation in Godot - Part 1: Mazes 
+  * [Procedural Generation in Godot - Part 1: Mazes · KCC Blog (kidscancode.org)](https://kidscancode.org/blog/2018/08/godot3_procgen1/)
+  * [Playlist](https://www.youtube.com/playlist?list=PLsk-HSGFjnaH82Bn6xbQNehatj3sIvtMQ)
+  * [First video](https://www.youtube.com/watch?v=YShYWaGF3Nc&list=PLsk-HSGFjnaH82Bn6xbQNehatj3sIvtMQ)
+* Create 3D view out of 2D map with 4-Bit based on Heartbeast 3D Dungeon Code Walkthrough
+  * [3D Dungeon Code Walkthrough in Under 15 Minutes - Godot 3.4](https://www.youtube.com/watch?v=6yqObNCkiiY&list=PLqd33NMgrBvPP-UtQNysP3WIRP6bgz7fr)
+* Implement loading of 2D map use tests of [Paper labyrinth](https://www.codingame.com/ide/puzzle/paper-labyrinth)
+  * convert tests in format of Procedural Generation in Godot - Part 1: Mazes
