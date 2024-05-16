@@ -7,3 +7,4 @@
 * Implement loading of 2D map use tests of [Paper labyrinth](https://www.codingame.com/ide/puzzle/paper-labyrinth)
   * convert tests in format of Procedural Generation in Godot - Part 1: Mazes
   * [Paper Labyrinth Notes](https://github.com/twiederk/Coding-Game-Puzzles/blob/master/src/test/resources/PaperLabyrinthNotes.jpg)
+* GOAL: Display dungeon in 2D and 3D view based von procedural generated dungeons
