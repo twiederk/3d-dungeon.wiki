@@ -6,6 +6,8 @@
   * Extract FirstPersonView from Univers
   * Rename Overview -> TopDownView
   * Display Player in TopDownView
+* Support larger maps, not only 4x4
+* Create better TileSets with proper tileIds (0-f)
 * Remove warning from Git (LF will be replaced by CRLF the next time Git touches it)
 * Universe
   * The Universe contains the Overview, which displays 2d map
