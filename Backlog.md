@@ -14,3 +14,6 @@
   * Add facing to player
   * Add turn to player
 * GOAL: Display dungeon in 2D and 3D view based von procedural generated dungeons
+* Level Editor
+  * 3D View read from TileMap
+  * Create Hex Map from TileMap
