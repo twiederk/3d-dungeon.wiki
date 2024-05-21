@@ -3,11 +3,10 @@
   * [Playlist](https://www.youtube.com/playlist?list=PLsk-HSGFjnaH82Bn6xbQNehatj3sIvtMQ)
   * [First video](https://www.youtube.com/watch?v=YShYWaGF3Nc&list=PLsk-HSGFjnaH82Bn6xbQNehatj3sIvtMQ)
 * Restructure scenes
-  * Rename Universe -> DungeonView
   * Extract FirstPersonView from Univers
   * Rename Overview -> TopDownView
   * Display Player in TopDownView
-  
+* Remove warning from Git (LF will be replaced by CRLF the next time Git touches it)
 * Universe
   * The Universe contains the Overview, which displays 2d map
   * The Universe contains the FirstPersonView, which displays 3d map
