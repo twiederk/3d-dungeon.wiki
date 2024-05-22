@@ -5,17 +5,9 @@
 * Analyse curren program flow and understand how to restruture
   * Which scene references the map scene as export variable?
 * Restructure scenes
-  * Extract FirstPersonView from Univers
-  * Rename Overview -> TopDownView
-  * Display Player in TopDownView
+  * Extract FirstPersonView from DungeonView
 * Create better TileSets with proper tileIds (0-f)
 * Remove warning from Git (LF will be replaced by CRLF the next time Git touches it)
-* Universe
-  * The Universe contains the Overview, which displays 2d map
-  * The Universe contains the FirstPersonView, which displays 3d map
-  * The Universe contains the Map which contains the tilemap with the dungeon
-  * The Universe loads different maps
-  * The Universe contains the player which is responsible for movement
 * 3D View (FirstPersonView)
   * add smooth moving
   * remove unnecessary code and assets
