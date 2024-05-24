@@ -4,6 +4,7 @@
   * [First video](https://www.youtube.com/watch?v=YShYWaGF3Nc&list=PLsk-HSGFjnaH82Bn6xbQNehatj3sIvtMQ)
 * 3D View (FirstPersonView)
   * add strafe_left, strafe_right
+  * Add door assets to create rooms with doors
   * remove unnecessary code and assets
 * 2D View (TopDownView)
   * Add facing to player
