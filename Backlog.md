@@ -5,9 +5,10 @@
 * 3D View (FirstPersonView)
   * add strafe_left, strafe_right
   * Add door assets to create rooms with doors
-  * remove unnecessary code and assets
 * 2D View (TopDownView)
   * Add facing to player
-* FirstPersonView and Player3D check if wall (String) has wall. Create an object which contains wall (String), hex (int) and has_wall. Use also constants for walls (const North_Wall = 0b0001)
-  * Create DungeonMap class
+* Create DungeonMap class
+  * FirstPersonView and Player3D check if wall (String) has wall.
+  * Create an object which contains wall (String), hex (int) and has_wall.
+  * Use also constants for walls (const North_Wall = 0b0001)
 * Create better TileSets with proper tileIds (0-f)
