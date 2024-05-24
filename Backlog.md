@@ -3,7 +3,7 @@
   * [Playlist](https://www.youtube.com/playlist?list=PLsk-HSGFjnaH82Bn6xbQNehatj3sIvtMQ)
   * [First video](https://www.youtube.com/watch?v=YShYWaGF3Nc&list=PLsk-HSGFjnaH82Bn6xbQNehatj3sIvtMQ)
 * 3D View (FirstPersonView)
-  * add strafe_left, strafe_right, back
+  * add strafe_left, strafe_right
   * remove unnecessary code and assets
 * 2D View (TopDownView)
   * Add facing to player
