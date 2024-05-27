@@ -1,8 +1,10 @@
-* GOAL: Display dungeon in 2D and 3D view based von procedural generated dungeons
+# Goals
+* [DONE] Display dungeon in 2D and 3D view, based on procedural generated dungeons
+* Create dungeons with rooms based on procedural generated dungeons
   * [Procedural Generation in Godot - Part 6: Dungeons](https://kidscancode.org/blog/2018/12/godot3_procgen6/)
-  * [Procedural Generation in Godot - Part 1: Mazes · KCC Blog (kidscancode.org)](https://kidscancode.org/blog/2018/08/godot3_procgen1/)
-  * [Playlist](https://www.youtube.com/playlist?list=PLsk-HSGFjnaH82Bn6xbQNehatj3sIvtMQ)
-  * [First video](https://www.youtube.com/watch?v=YShYWaGF3Nc&list=PLsk-HSGFjnaH82Bn6xbQNehatj3sIvtMQ)
+* Display monster in dungeon
+
+# Requirements
 * 3D View (FirstPersonView)
   * add strafe_left, strafe_right
   * Add door assets to create rooms with doors (use layers of tilemap)
