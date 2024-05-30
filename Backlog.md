@@ -12,6 +12,7 @@
   * Add facing to player
 * Create DungeonMap class
   * FirstPersonView and Player3D check if wall (String) has wall.
+  * Type Arrays: Array[int], Array[String]
   * Create an object which contains wall (String), hex (int) and has_wall.
   * Use also constants for walls (const North_Wall = 0b0001)
 * Clean up usage and conversion of walls (String) and hex (int) about map. Three Array of string is only for saving or debugging purposes. The Array of ints is the important one to work with.
