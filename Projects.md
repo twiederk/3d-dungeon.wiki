@@ -33,3 +33,7 @@
 * Start project
 * Completing 1-Bit-Godot course
 * Game on my wish list
+
+# CodinGame
+* Bot Programming: Summer Challenge 2024 with Fiverr - Olymbits
+* Starts at Tuesday, the 11.June
