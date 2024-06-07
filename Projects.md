@@ -1,9 +1,6 @@
 
 |Project|Next step|Motivation|
 |----|----|----|
-|JID|Recover code and build release|Archive my work from my time as student|
-|Escape|Recover code and build release|Archive my work from my time as student|
-|BAO|Recover code and build release|Archive my work from my time as student|
 |CodinGame|Bot Programming: Summer Challenge 2024 with Fiverr - Olymbits|Starts at Tuesday, the 11.June|
 |Platform Game|Test Dialogic and Dialogue Manager|Continue working with Jonas|
 |Dungeon Crawler|Add code of 3d-dungeon to DungeonCrawler project<br>Implement combat system<br>Implement adventure called Ballista|childhood wish|
@@ -14,3 +11,6 @@
 |Diamant|Start project|Game on my wish list|
 |Kaiser (C64)|Start project|Game on my wish list|
 |d20cs|Battle Tab|Playing D&D with my kids|
+|JID|Recover code and build release|Archive my work from my time as student|
+|Escape|Recover code and build release|Archive my work from my time as student|
+|BAO|Recover code and build release|Archive my work from my time as student|
